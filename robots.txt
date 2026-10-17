@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-11e6b30b0d.flahfwv.cn/sitemap.xml
